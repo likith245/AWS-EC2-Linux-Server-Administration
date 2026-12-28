@@ -1,0 +1,3 @@
+AWS EC2 Linux Server Administration | AWS, Linux, Apache, EBS
+- Deployed and administered Amazon Linux EC2 infrastructure, configuring secure SSH access, Security Groups, Apache web services and host-level firewall policies.
+- Provisioned EBS storage, configured persistent XFS filesystems, performed OS patching, infrastructure monitoring and service incident troubleshooting.
